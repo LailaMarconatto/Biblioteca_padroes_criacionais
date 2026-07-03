@@ -1,0 +1,5 @@
+package examples.factory.copy;
+
+public interface Veiculo {
+    void mover();
+}

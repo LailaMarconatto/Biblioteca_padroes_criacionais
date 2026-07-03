@@ -1,0 +1,10 @@
+package examples.factory.copy;
+
+public class Carro implements Veiculo {
+
+    @Override
+    public void mover() {
+        System.out.println("Carro em movimento.");
+    }
+
+}

@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"builder"},{"l":"examples.builder"},{"l":"examples.factory"},{"l":"examples.prototype"},{"l":"examples.singleton"},{"l":"exceptions"},{"l":"factory"},{"l":"prototype"},{"l":"singleton"},{"l":"util"}];updateSearchResults();

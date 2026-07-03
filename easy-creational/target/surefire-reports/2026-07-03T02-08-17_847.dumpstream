@@ -1,0 +1,5 @@
+# Created at 2026-07-03T02:08:19.005
+Boot Manifest-JAR contains absolute paths in classpath 'D:\laila\eclipse-workspace\Biblioteca_padroes_criacionais\easy-creational\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

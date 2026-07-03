@@ -1,0 +1,10 @@
+builder
+examples.builder
+examples.factory
+examples.prototype
+examples.singleton
+exceptions
+factory
+prototype
+singleton
+util

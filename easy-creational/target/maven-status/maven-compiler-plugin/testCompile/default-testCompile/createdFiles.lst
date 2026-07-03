@@ -1,0 +1,10 @@
+factory\GenericFactoryTest.class
+factory\Veiculo.class
+prototype\Pessoa.class
+builder\Pessoa.class
+prototype\PrototypeRegistryTest.class
+factory\Moto.class
+singleton\TestObject.class
+factory\Carro.class
+builder\GenericBuilderTest.class
+singleton\SingletonRegistryTest.class
